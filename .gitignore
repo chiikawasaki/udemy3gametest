@@ -1,0 +1,28 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Uu]ser[Ss]ettings/
+
+# IDE specific
+/.idea/
+/*.sln
+/*.csproj
+/*.unityproj
+
+# 追加する除外設定
+/[Bb]uilds/
+/*.apk
+/*.aab
+/*.unitypackage
+/.utmp/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/*_BurstDebugInformation_DoNotShip/
